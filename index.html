@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borja - Portfolio</title>
+    <meta name="description" content="Portfolio personal de proyectos y habilidades.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Borja<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container">
+            <div class="hero-content">
+                <span class="badge">Hola, mundo 👋</span>
+                <h1>Sobre mí</h1>
+                <p>Programador con experiencia en proyectos de I+D y tratamiento de datos. Apasionado por la resolución
+                    de problemas complejos y la innovación técnica. En mi tiempo libre exploro mi faceta como
+                    <em>maker</em>, ideando y construyendo proyectos propios para experimentar con nuevas tecnologías.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+                    <a href="#contact" class="btn btn-outline">Contactar</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="blob-shape"></div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section container">
+            <div class="section-header">
+                <h2>Mis Proyectos</h2>
+                <p>Bienvenido a mi portfolio. Aquí comparto los proyectos en los que he trabajado.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card"
+                    onclick="window.open('https://www.linkedin.com/feed/update/urn:li:activity:7356392730840723456/', '_blank')"
+                    style="cursor: pointer;">
+                    <div class="project-image"
+                        style="background: url('images/immich.jpg') top left/cover no-repeat; background-color: #2d3748;">
+                    </div>
+                    <div class="project-info">
+                        <div class="tags">
+                            <span class="tag">Raspberry Pi</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Immich</span>
+                        </div>
+                        <h3>Servidor de Fotos Personal</h3>
+                        <p>Alternativa open-source a Google Fotos autoalojada en una Raspberry Pi para privacidad total.
+                        </p>
+                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7356392730840723456/"
+                            target="_blank" class="project-link" onclick="event.stopPropagation()">Ver publicación en
+                            LinkedIn →</a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card"
+                    onclick="window.open('https://brj-23.github.io/CalendarioVacaciones/', '_blank')"
+                    style="cursor: pointer;">
+                    <div class="project-image"
+                        style="background: url('images/Vacaciones.png') top left/cover no-repeat; background-color: #2d3748;">
+                    </div>
+                    <div class="project-info">
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3>Calendario de Vacaciones</h3>
+                        <p>Aplicación web interactiva para visualizar de días festivos y vacaciones fácilmente.</p>
+                        <a href="https://brj-23.github.io/CalendarioVacaciones/" target="_blank" class="project-link"
+                            onclick="event.stopPropagation()">Ver proyecto →</a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card"
+                    onclick="window.open('https://github.com/BRJ-23/AplicacionFinanciera', '_blank')"
+                    style="cursor: pointer;">
+                    <div class="project-image"
+                        style="background: url('images/AppFinanciera.png') top left/cover no-repeat; background-color: #2d3748;">
+                    </div>
+                    <div class="project-info">
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Data</span>
+                        </div>
+                        <h3>Aplicación Financiera</h3>
+                        <p>Aplicación de escritorio para gestionar movimientos financieros personales.</p>
+                        <a href="https://github.com/BRJ-23/AplicacionFinanciera" target="_blank" class="project-link"
+                            onclick="event.stopPropagation()">Ver repositorio en GitHub →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section container">
+            <div class="contact-box">
+                <h2>Contacto</h2>
+                <p>Si te interesa mi trabajo, tienes alguna propuesta o simplemente quieres conectar, aquí tienes mis
+                    enlaces:</p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                    <a href="mailto:abal.varela@gmail.com" class="btn btn-primary">✉️ abal.varela@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/borja-abal-varela-brj/" target="_blank"
+                        class="btn btn-outline">LinkedIn</a>
+                    <a href="https://github.com/BRJ-23" target="_blank" class="btn btn-outline">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
